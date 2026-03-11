@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Application/CleanArchDemo.Application.csproj" />
+    <Project Path="Core/CleanArchDemo.Core.csproj" />
+    <Project Path="Infrastructure/CleanArchDemo.Infrastructure.csproj" />
+    <Project Path="WebAPI/CleanArchDemo.API.csproj" />
+  </Folder>
+</Solution>
