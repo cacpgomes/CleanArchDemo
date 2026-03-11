@@ -6,7 +6,7 @@ A demo for an implementation of Clean Architecture using .NET 10.
 
 ## What Is This?
 
-CleanArchDemo is a REST API that demonstrates **Clean Architecture** patterns in a real, runnable application—not just code snippets.
+CleanArchDemo is a REST API that demonstrates **Clean Architecture** patterns in a real, runnable application.
 It has a very simple model of a Presentation persisted in memory.
 
 ---
